@@ -1,0 +1,7 @@
+ORDER Domain Overview:
+An Order represents a commercial transaction initiated by a customer. 
+Each order consists of:
+- Order Header (order ID, date, customer details)
+- Order Items (list of purchased items)
+- Shipping Details (address, city, postal code, country)
+Amounts must be calculated as quantity x unit price.

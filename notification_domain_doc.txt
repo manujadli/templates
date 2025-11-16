@@ -1,0 +1,8 @@
+NOTIFICATION Domain Overview:
+Notifications are messages sent to customers via email or SMS.
+A notification includes:
+- Notification ID
+- Type (EMAIL, SMS, SYSTEM)
+- Timestamp
+- Recipient details
+- Message text

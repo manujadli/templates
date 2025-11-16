@@ -1,0 +1,10 @@
+{
+  "notificationId": "{{notification_id}}",
+  "type": "{{type}}",
+  "timestamp": "{{timestamp}}",
+  "recipient": {
+    "email": "{{email}}",
+    "phone": "{{phone}}"
+  },
+  "message": "{{message}}"
+}

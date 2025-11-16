@@ -1,0 +1,14 @@
+{
+  "invoiceNumber": "INV-2009",
+  "invoiceDate": "2025-02-10",
+  "customerId": "CUST-001",
+  "lineItems": [
+    {
+      "description": "Laptop",
+      "quantity": 1,
+      "price": 1200
+    }
+  ],
+  "totalAmount": 1200,
+  "dueDate": "2025-03-01"
+}

@@ -1,0 +1,19 @@
+{
+  "orderId": "{{order_id}}",
+  "orderDate": "{{order_date}}",
+  "customerId": "{{customer_id}}",
+  "items": [
+    {
+      "itemId": "{{item_id}}",
+      "description": "{{description}}",
+      "quantity": "{{quantity}}",
+      "unitPrice": "{{unit_price}}"
+    }
+  ],
+  "shipping": {
+    "address": "{{shipping_address}}",
+    "city": "{{shipping_city}}",
+    "postalCode": "{{shipping_postal}}",
+    "country": "{{shipping_country}}"
+  }
+}

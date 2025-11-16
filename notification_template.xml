@@ -1,0 +1,12 @@
+<Notification>
+    <NotificationId>{{notification_id}}</NotificationId>
+    <Type>{{type}}</Type>
+    <Timestamp>{{timestamp}}</Timestamp>
+
+    <Recipient>
+        <Email>{{email}}</Email>
+        <Phone>{{phone}}</Phone>
+    </Recipient>
+
+    <Message>{{message}}</Message>
+</Notification>

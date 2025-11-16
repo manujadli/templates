@@ -1,0 +1,10 @@
+<Notification>
+  <NotificationId>N-5678</NotificationId>
+  <Type>EMAIL</Type>
+  <Timestamp>2025-01-20T14:30:00Z</Timestamp>
+  <Recipient>
+    <Email>customer@example.com</Email>
+    <Phone>+11234567890</Phone>
+  </Recipient>
+  <Message>Your order has been shipped.</Message>
+</Notification>

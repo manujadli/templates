@@ -1,0 +1,16 @@
+<Billing>
+    <InvoiceNumber>{{invoice_number}}</InvoiceNumber>
+    <InvoiceDate>{{invoice_date}}</InvoiceDate>
+    <CustomerId>{{customer_id}}</CustomerId>
+    <Amount>{{amount}}</Amount>
+    <DueDate>{{due_date}}</DueDate>
+
+    <BillingDetails>
+        <LineItem>
+            <Description>{{description}}</Description>
+            <Price>{{price}}</Price>
+            <Quantity>{{quantity}}</Quantity>
+            <Total>{{total}}</Total>
+        </LineItem>
+    </BillingDetails>
+</Billing>

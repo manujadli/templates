@@ -1,0 +1,14 @@
+{
+  "invoiceNumber": "{{invoice_number}}",
+  "invoiceDate": "{{invoice_date}}",
+  "customerId": "{{customer_id}}",
+  "lineItems": [
+    {
+      "description": "{{description}}",
+      "quantity": "{{quantity}}",
+      "price": "{{price}}"
+    }
+  ],
+  "totalAmount": "{{amount}}",
+  "dueDate": "{{due_date}}"
+}

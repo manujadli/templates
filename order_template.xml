@@ -1,0 +1,25 @@
+<Order>
+    <OrderHeader>
+        <OrderId>{{order_id}}</OrderId>
+        <OrderDate>{{order_date}}</OrderDate>
+        <CustomerId>{{customer_id}}</CustomerId>
+        <Currency>{{currency}}</Currency>
+    </OrderHeader>
+
+    <OrderItems>
+        <Item>
+            <ItemId>{{item_id}}</ItemId>
+            <Description>{{description}}</Description>
+            <Quantity>{{quantity}}</Quantity>
+            <UnitPrice>{{unit_price}}</UnitPrice>
+            <Total>{{total}}</Total>
+        </Item>
+    </OrderItems>
+
+    <Shipping>
+        <Address>{{shipping_address}}</Address>
+        <City>{{shipping_city}}</City>
+        <PostalCode>{{shipping_postal}}</PostalCode>
+        <Country>{{shipping_country}}</Country>
+    </Shipping>
+</Order>

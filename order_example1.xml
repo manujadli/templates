@@ -1,0 +1,23 @@
+<Order>
+  <OrderHeader>
+    <OrderId>ORD-1001</OrderId>
+    <OrderDate>2025-01-15</OrderDate>
+    <CustomerId>CUST-001</CustomerId>
+    <Currency>USD</Currency>
+  </OrderHeader>
+  <OrderItems>
+    <Item>
+      <ItemId>ITEM-55</ItemId>
+      <Description>Laptop</Description>
+      <Quantity>1</Quantity>
+      <UnitPrice>1200</UnitPrice>
+      <Total>1200</Total>
+    </Item>
+  </OrderItems>
+  <Shipping>
+    <Address>123 Main Street</Address>
+    <City>New York</City>
+    <PostalCode>10001</PostalCode>
+    <Country>USA</Country>
+  </Shipping>
+</Order>
